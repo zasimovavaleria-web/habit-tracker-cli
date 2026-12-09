@@ -23,7 +23,7 @@
 1. Клонируйте репозиторий:
    ```bash
    git clone https://github.com
-   cd habit-tracker
+   cd habit-tracker-cli
    ```
 
 2. Запустите скрипт:
