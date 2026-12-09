@@ -177,7 +177,7 @@ def interactive_tracker(
     print(f"\nТрекер готов к работе (ваше среднее настроение: {avg_mood:.1f}/10).")
     print(f"🔥 Текущая ударная серия (от 80% нормы): {streak} дн.")
     print("Команды: 'stat' — полная статистика, 'chart' — график прогресса, 'export' — выгрузить в Excel (CSV),")
-    print("         'del' — удалить последнюю запись, 'q' — выход.")
+    print("         'del' — удалить последнюю запись, 'help или ?' — список доступных команд, 'q' — выход.")
 
     while True:
         try:
@@ -203,6 +203,10 @@ def interactive_tracker(
 
             if raw_minutes == "export":
                 export_to_csv(records, avg_sport, avg_water)
+                continue
+
+            if raw_minutes in {"help", "?"}:
+                print("Доступные команды: stat, chart, export, del, q")
                 continue
 
             if raw_minutes == "del":
