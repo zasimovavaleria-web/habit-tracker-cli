@@ -22,7 +22,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/zasimovavaleria-web/habit-tracker-cli.git
    cd habit-tracker-cli
    ```
 
